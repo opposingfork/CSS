@@ -1,0 +1,31 @@
+#box1{
+border: 1px solid;
+height: 100px;
+width: 100px;
+background: pink;
+position: sticky;
+top: 0px;
+bottom: 0px;
+}
+#box2{
+border: 1px solid;
+height: 50px;
+width: 50px;
+background: purple;
+position: relative;
+top: 100px
+right: 100px
+}
+
+/*position types:
+
+static: normal state
+relative: relative to a point of origin
+	top: 50px;
+	left: 50px;
+absolute: taken out of the aflow of document
+fixed: stays at position of newport
+	top: 0px this box is fixed to the top corner
+sticky: sticks to a position when scrolling
+	bottom: 0px this box sticks to the bottom when scrolling up
+*/

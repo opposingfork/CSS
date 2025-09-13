@@ -1,0 +1,32 @@
+a:link{
+color:blue;
+}
+a:visited{
+color:grey;
+}
+a:hover{
+color:red;
+}
+a:active{
+color:violet;
+}
+button:hover{
+color:red;
+}
+button:active{
+background-color:red;
+}
+/*
+li:nth-child(1){
+background-color: yellow;
+}
+*/
+li:nth-child(even){
+background-color: yellow;
+} /*this property applies to all even siblings in the list*/
+li:nth-child(odd){
+background-color: green;
+}
+li:nth-child(3n+1){
+background-color: red;
+} /*this applies to every THIRD sibling, +1 is the starting number*/

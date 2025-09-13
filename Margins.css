@@ -1,0 +1,22 @@
+body{
+margin: 0px; /*(now the box is touching the browser newport)*/
+}
+#box1{
+border: 5px solid;
+width: 250px;
+height: 250px;
+font-size: 22px;
+background: greenyellow;
+margin-top: 50px; /*you could also use 50% instead of 50px*/
+margin-left: 60px; /*if you set this to "auto" the box would stick to the right side of browser,if you set both left and right to auto it would be centered*/
+margin-right: 60px;
+margin-bottom: 40px;
+/*margin: 50px (this makes all top left right bottom combined 50)*/
+}
+#box2{
+border: 5px solid;
+width: 250px;
+height: 250px;
+font-size: 22px;
+background: dodgerblue;
+}

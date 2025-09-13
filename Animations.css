@@ -1,0 +1,44 @@
+#box1{
+width: 250px;
+height: 250px;
+background: red;
+text-align: center;
+font-size: 255px;
+/*
+animation: uniquename;
+animation-play-state: running; (pause, running)
+animation-iteration-count: infinite; (this creates a loop)
+animation-delay: 1s; (delay after animation end)
+animation-timing-function: ease-in; (ease-in, ease-out, ease, linear)
+animation-duration:5s;
+*/
+/*animation: 3s linear 0s infinite running uniquename (shortcut version)*/
+}
+#box1.active{
+animation: 3s linear 0s infinite running uniquename
+} /*animation plays when click*/
+
+@keyframes uniquename{
+	from{margin-left: 100%}
+	to{margin-left:0%}
+}
+
+@keyframes myRotate{
+100%{transform: rotateX(360deg)}
+} /*once animation reaches 100% it rotates.*/
+
+@keyframes myOpacity{
+50%{opacity: 0;}
+}
+
+@keyframe myScale{
+50%{transform: scale(0.5, 0.5);}
+}
+
+@keyframes colorChange{
+0%{color: red;}
+20%{color: orange;}
+40%{color: yellow;}
+60%{color: green;}
+80%{color: blue;}
+}

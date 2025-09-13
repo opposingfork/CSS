@@ -1,0 +1,40 @@
+#a{
+ color:red;
+ font-family:"sans-serif", "consolas";
+ font-style:italic;
+ font-weight:bold;
+ text-decoration: orange wavy underline;
+ font-size: 19px;
+}
+#b{
+ color:green;
+ font-family:"consolas", "sans-serif";
+ font-style:normal;
+ font-weight:bold;
+ text-decoration: orange wavy underline;
+ font-size: 16px;
+}
+#c{
+ color:blue;
+ font-family:"harvest_season.otf", "consolas";
+ font-style:oblique;
+ font-weight:69;
+ text-decoration: orange wavy underline;
+ font-size: 26px;
+}
+#d{
+ color:yellow;
+ font-family:"gill-sans", "consolas";
+ font-style:inherit;
+ font-weight:bold;
+ text-decoration: orange wavy underline;
+ font-size: 18px;
+}
+#e{
+ color:gray;
+ font-family:"sans-serif", "consolas";
+ font-style:initial;
+ font-weight:999;
+ text-decoration: orange wavy underline;
+ font-size: 22px;
+}

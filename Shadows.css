@@ -1,0 +1,5 @@
+#text{
+text-shadow: 5px 5px 5px grey;
+box-shadow: 5px -5px 5px black;
+}
+/*the first 2 numbers are the coordinates, they can be negative to change direction. third number is shadow blur, then there's the color, you can repeat all those by adding a comma after the first color then repeating the coordinates to create a second shadow.*/

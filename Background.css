@@ -1,0 +1,9 @@
+body{
+background-image: url("URL or FileName")
+background-position: center /*top, bottom, center, right, left*/
+background-size: cover /*background expands when resizing*/
+background: red
+background: linear-gradient(to top red, blue); /*to top,bottom,left,right (to sort color gradient)*/
+background-repeat: no-repeat;
+background-attachment: fixed; /*fixed, scroll*/
+}
